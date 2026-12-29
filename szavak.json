@@ -1,0 +1,12 @@
+[
+  ["repülőtér", "airport", "Utazás"],
+  ["bőrönd", "suitcase", "Utazás"],
+  ["útlevél", "passport", "Utazás"],
+  ["reggeli", "breakfast", "Étel"],
+  ["vacsora", "dinner", "Étel"],
+  ["számla", "bill / check", "Étel"],
+  ["megbeszélés", "meeting", "Munka"],
+  ["határidő", "deadline", "Munka"],
+  ["feladat", "task", "Munka"],
+  ["időjárás", "weather", "Mindennapok"]
+]
