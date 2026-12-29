@@ -81,5 +81,7 @@
   ["söpörni", "sweep", "swept", "swept"],
   ["harapni", "bite", "bit", "bitten"],
   ["harcolni / küzdeni", "fight", "fought", "fought"],
+  ["megbocsátani", "forgive", "forgave", "forgiven"],
+  ["megfagyni", "freeze", "froze", "frozen"],
   ["mutatni", "show", "showed", "shown"]
 ]
